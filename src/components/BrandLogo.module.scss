@@ -1,0 +1,19 @@
+.lockup {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  gap: 0.3em;
+  color: var(--text-color);
+  font-family: var(--font-logo);
+  font-size: 1.4375rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+
+  img {
+    display: block;
+    flex: none;
+    inline-size: 1.75rem;
+    block-size: auto;
+  }
+}

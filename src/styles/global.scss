@@ -1,0 +1,115 @@
+@font-face {
+  font-family: "Nunito";
+  src: url("@fontsource/nunito/files/nunito-latin-700-normal.woff2")
+    format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Variable";
+  src: url("@fontsource-variable/roboto/files/roboto-latin-wght-normal.woff2")
+    format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  // Match the preview's Latin text while leaving Japanese symbols in Noto.
+  unicode-range: U+0020-007E;
+}
+
+:root {
+  --font-body:
+    "Roboto Variable", "Noto Sans JP Variable", "Hiragino Sans", "Yu Gothic UI",
+    Meiryo, system-ui, sans-serif;
+  --font-logo: "Nunito", system-ui, sans-serif;
+  --brand-sage-green: #a8b9a3;
+  --brand-blue-gray: #718394;
+  --brand-off-white: #f5f4ef;
+  --brand-soft-orange: #e99a55;
+  --button-primary-bg: #647960;
+  --button-primary-hover: #586d54;
+  --button-primary-active: #4c6049;
+  --button-primary-text: #fff;
+  --button-secondary-bg: #d0ddcc;
+  --button-secondary-hover: #c2d2be;
+  --button-secondary-active: #b4c6af;
+  --button-secondary-text: #354a35;
+  --button-disabled-bg: #e5e7e4;
+  --button-disabled-text: #929990;
+  --button-focus: #263442;
+  --button-focus-gap: #fff;
+  --system-danger-text: #b53a32;
+  --system-info-surface: color-mix(in srgb, var(--brand-blue-gray) 20%, white);
+  --system-danger-surface: #fde9e7;
+  --error-notice-gap: 1rem;
+  --system-danger-badge-surface: var(--system-danger-text);
+  --system-danger-badge-text: #fff;
+  --system-warning-text: #c45100;
+  --system-warning-surface: #fffdf8;
+  --system-warning-badge-surface: #ffd19c;
+  --system-warning-badge-text: #9a3400;
+  --system-snackbar-surface: #354555;
+  --system-snackbar-text: #fff;
+  --system-snackbar-action: #eb9f55;
+  --text-color: #263442;
+
+  background: var(--brand-off-white);
+  color: var(--text-color);
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+main h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+h2,
+h3 {
+  font-weight: 600;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+p[role="alert"] {
+  color: var(--system-danger-text);
+}
+
+:focus-visible {
+  outline: 3px solid var(--text-color);
+  outline-offset: 3px;
+}
+
+:is(
+    input:not([type="radio"], [type="checkbox"]),
+    select,
+    textarea
+  ):focus:enabled {
+  border-color: var(--button-primary-hover);
+  outline: none;
+  box-shadow: inset 0 0 0 1px var(--button-primary-hover);
+}

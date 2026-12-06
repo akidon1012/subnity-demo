@@ -1,0 +1,38 @@
+.schedulePreview {
+  min-inline-size: 0;
+  padding-block: 0.75rem;
+  border-block: 1px solid #d9ded5;
+  font-size: 0.875rem;
+
+  h2 {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  p {
+    margin: 0.35rem 0 0;
+  }
+
+  table {
+    inline-size: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 0.65rem 0 0;
+  }
+
+  th,
+  td {
+    padding: 0.35rem 0.25rem;
+    border-block-end: 1px solid #d9ded5;
+    text-align: start;
+    vertical-align: top;
+  }
+
+  td {
+    overflow-wrap: anywhere;
+  }
+
+  small {
+    display: block;
+  }
+}

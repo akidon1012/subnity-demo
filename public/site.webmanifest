@@ -1,0 +1,28 @@
+{
+  "name": "SUBNITY",
+  "short_name": "SUBNITY",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#A8B9A3",
+  "background_color": "#F5F4EF",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/android-chrome-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

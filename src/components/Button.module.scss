@@ -1,0 +1,47 @@
+.button {
+  --button-bg: var(--button-secondary-bg);
+  --button-hover: var(--button-secondary-hover);
+  --button-active: var(--button-secondary-active);
+  --button-text: var(--button-secondary-text);
+
+  display: inline-grid;
+  min-block-size: 44px;
+  place-items: center;
+  padding: 0.4rem 0.7rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--button-bg);
+  color: var(--button-text);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+
+  &[data-button-variant="primary"] {
+    --button-bg: var(--button-primary-bg);
+    --button-hover: var(--button-primary-hover);
+    --button-active: var(--button-primary-active);
+    --button-text: var(--button-primary-text);
+  }
+
+  &:hover:not(:disabled) {
+    background: var(--button-hover);
+  }
+
+  &:active:not(:disabled) {
+    background: var(--button-active);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--button-focus);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--button-focus-gap);
+  }
+
+  &:disabled {
+    background: var(--button-disabled-bg);
+    color: var(--button-disabled-text);
+    cursor: not-allowed;
+  }
+}

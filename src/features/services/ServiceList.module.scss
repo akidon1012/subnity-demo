@@ -1,0 +1,82 @@
+.page {
+}
+
+.contract {
+  min-inline-size: 0;
+  padding-block-end: 0.35rem;
+  border-block-end: 1px solid #d9ded5;
+
+  h2 {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+}
+
+.contractDetails {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.65rem 0;
+
+  > div {
+    display: grid;
+    grid-template-columns: 5.25rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+
+  dt {
+    color: #495c6a;
+    font-size: 0.8rem;
+  }
+
+  dd {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+}
+
+.contractLink {
+  display: flex;
+  inline-size: fit-content;
+  min-block-size: 2.75rem;
+  align-items: center;
+  gap: 0.55rem;
+  margin-inline-start: auto;
+  padding: 0.35rem 0.25rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: transparent;
+  color: #495c6a;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-align: start;
+  text-decoration: none;
+
+  &::after {
+    content: "";
+    flex: none;
+    inline-size: 0.45rem;
+    block-size: 0.45rem;
+    border-block-start: 1px solid currentColor;
+    border-inline-end: 1px solid currentColor;
+    transform: rotate(45deg);
+  }
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.page .deadlineDetails {
+  display: block;
+}
+
+.entryButton {
+  inline-size: 100%;
+}
+
+.add {
+  margin-block-start: 1rem;
+}

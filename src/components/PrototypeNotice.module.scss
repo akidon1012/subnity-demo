@@ -1,0 +1,28 @@
+.notice {
+  background: var(--system-info-surface);
+  color: var(--text-color);
+  font-size: 0.8125rem;
+}
+
+.inner {
+  display: flex;
+  max-inline-size: 60rem;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-inline: auto;
+  padding: 0.5rem clamp(0.75rem, 4vw, 2rem);
+
+  svg {
+    flex: none;
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-width: 1.8;
+  }
+
+  p {
+    margin: 0.125rem 0 0;
+  }
+}
